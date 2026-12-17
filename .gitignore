@@ -1,0 +1,16 @@
+# Binaries
+terraform-provider-structs
+dist/
+
+# Terraform / OpenTofu
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+coverage.out
